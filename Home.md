@@ -1,24 +1,27 @@
-Welcome to the innovationprojects wiki!
+Welcome to the innovation project's wiki!
 
-# Bringing people with shyness together 
-Team: 			Aishwarya Navale & Manouj Kumar Govindaraju
+# FUB - Freelancer's Hub
+Team: 			Immersifiers
+Members:		Aishwarya Navale & Manouj Kumar Govindaraju
 Date Created:		September 05, 2018
-Date Last Updated:	September 06, 2018
+Date Last Updated:	September 09, 2018
 
 ## Project Overview
 ### Purpose
 
-Social anxiety is the fear of situations which involves communication and interaction with other people. This problem is reported to be present in almost all areas of a person’s life. This fear is chronic and it does not cure on its own. 
-The purpose of this project is to help people overcome social anxiety and to improve confidence levels. It also aims at building the existing communities for these people. This project is assumed to serve as a CBT by itself.
-Objective
-The key objective of this project is to design a technological solution which will reduce the anxiety level of a person suffering from social anxiety, irrespective of his/her age and location. Helping people overcome the fear of being introduced to other people and the fear of having a normal conversation is the target scope of this project.
+The purpose of this project is to bring freelancers together. One of the major problems faced by freelancers is the shortage of labor. If they come together with people of same skills/ required skills, they can achieve more. When this happens, the probability of them founding a start-up is more. This win-win idea will expand the the community of freelancers irrespective of their location, skills.
 
-### The main goals of this project are:
-●	To create a Virtual Reality application to connect people within their community (of people with the same issue).
-●	To enable users to interact with strangers and ultimately expand the community.
+### Objective
+The key objective of this project is to design an smart phone application which will enable freelancers to find other freelancers anywhere in the world. It will allow an user to locate, speak and even to organize a meet-up with other freelancers(users) from any part of the world.
+
+### The main goals of this application are:
+●	To allow users to create a freelancer profile.
+●	To provide the option to find, filter and identify other freelancers. 
+●	To enable the users to schedule a meet-up event.
 
 ## Research
 ### Audit of Design Precedents
+
 Review of existing work and products. Design precedents are anything that already exists that can inform or influence your design. This includes anything that can create meaning for your design solution or even help you communicate it to others (for example, “it’s like Uber for _____ ” would mean that Uber is a design precedent even if the scenario in which someone uses the new product is much different from a scenario in which someone currently uses Uber).
 Competitive Analysis
 Summarize your team’s evaluation of ‘competitor’ products such as websites, apps, etc.. Competitor products differ from precedents in that precedents are not necessarily in direct competition with your target users or stakeholders. Document how yours is/would be different. 
