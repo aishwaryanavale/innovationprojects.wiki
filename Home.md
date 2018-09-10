@@ -9,7 +9,7 @@ Date Last Updated:	September 09, 2018
 ## Project Overview
 ### Purpose
 
-The purpose of this project is to bring freelancers together. One of the major problems faced by freelancers is the shortage of labor. If they come together with people of same skills/ required skills, they can achieve more. When this happens, the probability of them founding a start-up is more. This win-win idea will expand the the community of freelancers irrespective of their location, skills.
+The purpose of this project is to bring freelancers together. When freelancers come together, they will have the opportunity to work together, share skills, and even launch a startup. This win-win idea will also expand the community of freelancers.
 
 ### Objective
 The key objective of this project is to design an smart phone application which will enable freelancers to find other freelancers anywhere in the world. It will allow an user to locate, speak and even to organize a meet-up with other freelancers(users) from any part of the world.
