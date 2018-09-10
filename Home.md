@@ -12,15 +12,22 @@ Date Last Updated:	September 09, 2018
 The purpose of this project is to bring freelancers together. When freelancers come together, they will have the opportunity to work together, share skills, and even launch a startup. This win-win idea will also expand the community of freelancers.
 
 ### Objective
-The key objective of this project is to design an smart phone application which will enable freelancers to find other freelancers anywhere in the world. It will allow an user to locate, speak and even to organize a meet-up with other freelancers(users) from any part of the world.
+The key objective of this project is to design a smartphone application which will enable freelancers to find other freelancers. It will allow a user to locate, speak to, form a group with other freelancers(users) from any part of the world.
 
 ### The main goals of this application are:
-●	To allow users to create a freelancer profile.
-●	To provide the option to find, filter and identify other freelancers. 
-●	To enable the users to schedule a meet-up event.
+●	allow users to create a freelancer profile - add skills & portfolio.
+●	provide an option to find, filter and identify other freelancers. 
+●	enable users to create a group - add, edit and manage members.
+●	chat with other freelancers.
+●	allow users to schedule a meeting with other freelancers.
 
 ## Research
 ### Audit of Design Precedents
+
+The existing applications for freelancers are the job finding apps like Upwork, and Fiverr and these applications links the freelancer with the job providers. These are the platform for users to showcase their works for recruiters to view.
+
+The other social networking applications such as LinkedIn and Facebook can link people. However, these are generic platforms in which the goals are multiple, and features are cluttered. 
+
 
 Review of existing work and products. Design precedents are anything that already exists that can inform or influence your design. This includes anything that can create meaning for your design solution or even help you communicate it to others (for example, “it’s like Uber for _____ ” would mean that Uber is a design precedent even if the scenario in which someone uses the new product is much different from a scenario in which someone currently uses Uber).
 Competitive Analysis
@@ -28,9 +35,11 @@ Summarize your team’s evaluation of ‘competitor’ products such as websites
 
 ### Heuristic Review
 Summarize your team’s heuristic review of existing ‘competitor’ products.
-Stakeholders
-Include a summary of key stakeholders including your Stakeholder Mapping diagram.
-User Interviews and Observations
+
+##Stakeholders
+![](C:\Users\Manouj\Desktop\StakeholderMapping-01)
+
+##User Interviews and Observations
 Outline your interview process. How did you select your interviewees? Which stakeholder group(s) are they part of? Who are they demographically? 
 
 ### Interview Questions
@@ -79,8 +88,8 @@ Diagrams are welcome and encouraged throughout this section.
 What are the key factors that drive your design solution?
 ●	What should a user be able to do? When (how quickly) can they do it?
 ●	What are key features that the app must have in order for the user to successfully use it?
-●	What are possible failure conditions and how are they handled?
-●	What one-time operations are done at the first execution (i.e., after installation)?
+●	What are the possible failure conditions and how are they handled?
+●	What are one-time operations done at the first execution (i.e., after installation)?
 ●	If the user creates entries of any kind (e.g., bookmarks), what are the limitations?
 ●	Generalize these ideas, and be as detailed and thorough as you can—because errors or misunderstandings here will mean extra work and rewriting code down the road.
 ●	What does the application do? What application states (high-level descriptions of core user scenarios) will the user encounter (a) the first time using site, (b) when creating ___, (c) when doing X, Y, or Z)? Consider the type of feedback a user should receive with each event.
